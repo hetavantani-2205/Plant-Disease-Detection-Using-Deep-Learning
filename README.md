@@ -12,6 +12,8 @@ This project focuses on plant disease classification using deep learning archite
 ## Dataset
 - Dataset: PlantDoc
 - Number of classes: 27
+- Training images used: 2200
+- validation images: 401
 - Test images used for evaluation: 252
 
 ## Technologies Used
