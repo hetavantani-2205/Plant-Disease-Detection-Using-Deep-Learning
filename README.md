@@ -30,7 +30,7 @@ This project focuses on plant disease classification using deep learning archite
 - ConvNeXt-Tiny notebook
 - EfficientNetB0 notebook
 - Ensemble evaluation
-- Project report
+
 
 ## Project Team
 - Hetav Antani
